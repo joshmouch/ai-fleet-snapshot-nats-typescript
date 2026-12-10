@@ -1,0 +1,24 @@
+{
+  "recipes": [
+    "ts-repo",
+    "npm-package"
+  ],
+  "buildOutcomes": {
+    "image": {
+      "kind": "image",
+      "recipe": "ts-repo",
+      "project": ".",
+      "output": {
+        "operation": "build"
+      }
+    },
+    "publish": {
+      "kind": "package",
+      "recipe": "ts-repo",
+      "project": ".",
+      "output": {
+        "operation": "publish"
+      }
+    }
+  }
+}
