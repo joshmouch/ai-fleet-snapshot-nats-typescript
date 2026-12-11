@@ -13,7 +13,7 @@ import {
   apply, fingerprint, imageDigest, isExactDelta,
   type Classification, type CommitOutcome, type Head, type HistoryRecord, type Image, type Permit,
   type ServingHead, type Transaction, type VersionedSnapshots,
-} from "@joshmouch/ai-fleet-snapshot-contracts-ts";
+} from "@joshmouch/ai-fleet-snapshot-contracts-typescript";
 import { Kvm, type KV, type KvEntry } from "@nats-io/kv";
 import type { NatsConnection } from "@nats-io/transport-node";
 
