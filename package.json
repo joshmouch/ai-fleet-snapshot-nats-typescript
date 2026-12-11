@@ -1,5 +1,5 @@
 {
-  "name": "@joshmouch/ai-fleet-snapshot-nats-typescript",
+  "name": "@joshmouch/ai-fleet-snapshot-nats-ts",
   "version": "0.1.0",
   "description": "NATS JetStream KV adapter for the VersionedSnapshots port (Conflux Durable Authority Storage snapshot-store)",
   "type": "module",
@@ -20,7 +20,7 @@
     "registry": "https://npm.pkg.github.com"
   },
   "dependencies": {
-    "@joshmouch/ai-fleet-snapshot-contracts-typescript": "github:joshmouch/ai-fleet-snapshot-contracts-typescript#771d162",
+    "@joshmouch/ai-fleet-snapshot-contracts-ts": "github:joshmouch/ai-fleet-snapshot-contracts-typescript#771d162",
     "@nats-io/kv": "3.4.0",
     "@nats-io/transport-node": "3.4.0"
   },

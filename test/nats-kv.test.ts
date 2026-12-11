@@ -5,8 +5,8 @@ import assert from "node:assert/strict";
 import { randomBytes } from "node:crypto";
 import { connect } from "@nats-io/transport-node";
 import { Kvm } from "@nats-io/kv";
-import { imageDigest, transactionBetween, type Image } from "@joshmouch/ai-fleet-snapshot-contracts-typescript";
-import { runConformance, fixtureBase } from "@joshmouch/ai-fleet-snapshot-contracts-typescript/conformance";
+import { imageDigest, transactionBetween, type Image } from "@joshmouch/ai-fleet-snapshot-contracts-ts";
+import { runConformance, fixtureBase } from "@joshmouch/ai-fleet-snapshot-contracts-ts/conformance";
 import { NatsKvSnapshots } from "../src/index.ts";
 
 const url = process.env.SNAPSHOT_NATS_URL ?? "nats://native-archive-broker.tail8400d9.ts.net:4222";
