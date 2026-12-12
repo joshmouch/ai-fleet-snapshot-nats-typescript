@@ -1,4 +1,4 @@
-// NATS JetStream KV adapter for the VersionedSnapshots port (ai-fleet-snapshot-contracts-ts).
+// NATS JetStream KV adapter for the VersionedSnapshots port (ai-fleet-snapshot-contracts-typescript).
 //
 // One KV key per authority namespace is the linearization point: `<ns>.head` holds the writer fence and the
 // accepted head, and every state change is a compare-and-swap on its KV revision. Everything else is
@@ -13,7 +13,7 @@ import {
   apply, fingerprint, imageDigest, isExactDelta,
   type Classification, type CommitOutcome, type Head, type HistoryRecord, type Image, type Permit,
   type ServingHead, type Transaction, type VersionedSnapshots,
-} from "@joshmouch/ai-fleet-snapshot-contracts-ts";
+} from "@joshmouch/ai-fleet-snapshot-contracts-typescript";
 import { Kvm, type KV, type KvEntry } from "@nats-io/kv";
 import type { NatsConnection } from "@nats-io/transport-node";
 

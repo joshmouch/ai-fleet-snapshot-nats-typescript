@@ -5,12 +5,12 @@ import assert from "node:assert/strict";
 import { randomBytes } from "node:crypto";
 import { connect } from "@nats-io/transport-node";
 import { Kvm } from "@nats-io/kv";
-import { imageDigest, transactionBetween, type Image } from "@joshmouch/ai-fleet-snapshot-contracts-ts";
-import { runConformance, fixtureBase } from "@joshmouch/ai-fleet-snapshot-contracts-ts/conformance";
+import { imageDigest, transactionBetween, type Image } from "@joshmouch/ai-fleet-snapshot-contracts-typescript";
+import { runConformance, fixtureBase } from "@joshmouch/ai-fleet-snapshot-contracts-typescript/conformance";
 import { NatsKvSnapshots } from "../src/index.ts";
 
 const url = process.env.SNAPSHOT_NATS_URL ?? "nats://native-archive-broker.tail8400d9.ts.net:4222";
-const nc = await connect({ servers: url, name: "ai-fleet-snapshot-nats-ts conformance" });
+const nc = await connect({ servers: url, name: "ai-fleet-snapshot-nats-typescript conformance" });
 const bucket = `snapshot_conformance_${randomBytes(6).toString("hex")}`;
 const kv = await new Kvm(nc).create(bucket, { history: 1, max_bytes: 256 * 1024 * 1024 });
 const maxPayload = nc.info!.max_payload;

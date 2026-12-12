@@ -1,13 +1,13 @@
-# ai-fleet-snapshot-nats-ts
+# ai-fleet-snapshot-nats-typescript
 
 NATS JetStream KV adapter for the `VersionedSnapshots` port
-([ai-fleet-snapshot-contracts-ts](https://github.com/joshmouch/ai-fleet-snapshot-contracts-ts)): Conflux Durable
+([ai-fleet-snapshot-contracts-typescript](https://github.com/joshmouch/ai-fleet-snapshot-contracts-typescript)): Conflux Durable
 Authority Storage's `snapshot-store:nats-kv` binding (ai-fleet
 `docs/plans/active/2026-10-16-service-adapters-and-state-ownership` decision 7).
 
 ```ts
 import { connect } from "@nats-io/transport-node";
-import { NatsKvSnapshots } from "@joshmouch/ai-fleet-snapshot-nats-ts";
+import { NatsKvSnapshots } from "@joshmouch/ai-fleet-snapshot-nats-typescript";
 
 const nc = await connect({ servers: "nats://nats.nats.svc.cluster.local:4222" });
 const store = await NatsKvSnapshots.open(nc, { bucket: "ai_fleet_snapshots", namespace: "fleet-organizer" });
