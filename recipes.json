@@ -1,24 +1,14 @@
 {
   "recipes": [
     "ts-repo",
-    "npm-package"
+    "check"
   ],
   "buildOutcomes": {
     "image": {
-      "kind": "image",
-      "recipe": "ts-repo",
-      "project": ".",
-      "output": {
-        "operation": "build"
-      }
+      "kind": "check-verdict"
     },
     "publish": {
-      "kind": "package",
-      "recipe": "ts-repo",
-      "project": ".",
-      "output": {
-        "operation": "publish"
-      }
+      "kind": "check-verdict"
     }
   }
 }
